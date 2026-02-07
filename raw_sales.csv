@@ -1,0 +1,6 @@
+transaction_id,customer_id,product_name,amount,date
+101,C500,Laptop,1200,2026-02-01
+102,,Mouse,25,2026-02-01
+103,C502,Keyboard,,2026-02-02
+104,C503,Monitor,300,2026-02-02
+105,C504,Laptop,1200,2026-02-03
